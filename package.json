@@ -7,18 +7,20 @@
     "vscode": "^1.80.0"
   },
   "author": "pawpengaga",
+  "publisher": "pawpengaga",
   "license": "MIT",
   "keywords": [
     "linter",
-    "ruby-on-rails",
+    "ruby on rails",
     "laravel",
-    "spring-boot",
+    "spring boot",
     "conventions",
     "oop"
   ],
   "categories": [
     "Linters"
   ],
+  "icon": "images/icon-beta-256x256.png",
   "activationEvents": [
     "onStartupFinished"
   ],

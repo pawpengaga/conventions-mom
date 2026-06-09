@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "_description": "Convenciones para Ruby on Rails asegurando Zeitwerk autoloading",
+  "profiles": [
+    {
+      "languageIds": ["ruby"],
+      "classRules": [
+        {
+          "_comment": "Las clases deben usar PascalCase sin un sufijo",
+          "declarationPattern": "class",
+          "namePattern": "[A-Z][a-zA-Z0-9]*(::[A-Z][a-zA-Z0-9]*)*",
+          "message": "Las clases deben usar PascalCase",
+          "severity": "error",
+          "expectedCase": "PascalCase"
+        },
+        {
+          "_comment": "Los Módulos deben usar PascalCase",
+          "declarationPattern": "module",
+          "namePattern": "[A-Z][a-zA-Z0-9]*(::[A-Z][a-zA-Z0-9]*)*",
+          "message": "Los módulos deben usar PascalCase",
+          "severity": "error",
+          "expectedCase": "PascalCase"
+        },
+        {
+          "_comment": "Los controladores deben terminar en Controller",
+          "declarationPattern": "class",
+          "namePattern": "[A-Z][a-zA-Z0-9]*(::[A-Z][a-zA-Z0-9]*)*Controller",
+          "message": "Los controladores deben terminar en 'Controller'",
+          "severity": "error",
+          "expectedCase": "PascalCase",
+          "requiredSuffix": "Controller"
+        },
+        {
+          "_comment": "Los mailers deben terminar en Mailer",
+          "declarationPattern": "class",
+          "namePattern": "[A-Z][a-zA-Z0-9]*Mailer",
+          "message": "Los mailers deben terminar en 'Mailer'",
+          "severity": "error",
+          "expectedCase": "PascalCase",
+          "requiredSuffix": "Mailer"
+        },
+        {
+          "_comment": "Los jobs deben terminar en Job",
+          "declarationPattern": "class",
+          "namePattern": "[A-Z][a-zA-Z0-9]*Job",
+          "message": "Los jobs deben terminar en 'Job'",
+          "severity": "error",
+          "expectedCase": "PascalCase",
+          "requiredSuffix": "Job"
+        }
+      ],
+      "fileRules": [
+        {
+          "_comment": "Los modelos deben estar en snake case, Zeitwerk lo valida",
+          "glob": "**/app/models/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Los controladores deben estar en snake case, Zeitwerk lo valida",
+          "glob": "**/app/controllers/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Los mailers deben estar en snake case, Zeitwerk lo valida",
+          "glob": "**/app/mailers/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Los jobs deben estar en snake case, Zeitwerk lo valida",
+          "glob": "**/app/jobs/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Los services deben estar en snake case, Zeitwerk lo valida",
+          "glob": "**/app/services/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Los concerns deben estar en snake case, Zeitwerk lo valida. Los Concerns sólo pueden ser módulos",
+          "glob": "**/app/concerns/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Los helpers deben estar en snake case y terminar en _helper",
+          "glob": "**/app/helpers/**/*_helper.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "app",
+          "severity": "error"
+        },
+        {
+          "_comment": "Las clases de Lib deben estar en snake case",
+          "glob": "**/lib/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "zeitwerkRoot": "lib",
+          "severity": "warning"
+        },
+        {
+          "_comment": "Las migraciones deben estar en snake case e iniciar con un timestamp. No vigiladas por Zeitwerk",
+          "glob": "**/db/migrate/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "severity": "error"
+        },
+        {
+          "_comment": "Los archivos de RSpec deben estar en snake_case",
+          "glob": "**/spec/**/*.rb",
+          "expectedCase": "snake_case",
+          "mustMatchClassName": false,
+          "severity": "warning"
+        }
+      ]
+    }
+  ]
+}
