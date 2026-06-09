@@ -190,7 +190,7 @@ export function rubyFileDefinesConstant(text: string, constantPath: string[]): b
    * Busca en todo el archivo
   */
   if (constantPath.length === 1) {
-    return new RegExp(`\\b(?:class|module)\\s+${escapeRegex(constantPath[0])}\\b`).test(text);
+    return new RegExp(`\\b(?:class|module)\\s+${escapeRegex(constantPath[0])}\\b`).test(text)
   }
 
   // WATCH: ??

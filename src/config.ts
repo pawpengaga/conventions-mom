@@ -18,7 +18,7 @@ export interface ClassRule {
   /** Mensaje mostarado en el diagnóstico del linter */
   message: string
   /** Nivel de severidad de la ocurrencia. Por defecto: `"error"` */
-  severtiy?: Severity
+  severity?: Severity
   /** Estilo de casing esperado */
   expectedCase?: CaseStyle
   /** Sufijo requerido para satisfacer la regla: Ej: `Controller` */
