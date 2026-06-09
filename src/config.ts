@@ -77,13 +77,13 @@ export interface NamingConfig {
  */
 export function loadConfig(raw: unknown): NamingConfig {
   if (typeof raw !== 'object' || raw === null) {
-    throw new Error('.namingrc.json debe ser un objeto JSON')
+    throw new Error('.momknowsbest.json debe ser un objeto JSON')
   }
 
   // Las validaciones son mínimas, se confía en el input del usuario
   const obj = raw as Record<string, unknown>
   if (!Array.isArray(obj.profiles)) {
-    throw new Error('.namingrc.json debe tener un array de "profiles"')
+    throw new Error('.momknowsbest.json debe tener un array de "profiles"')
   }
 
   return raw as NamingConfig

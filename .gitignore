@@ -2,3 +2,5 @@ notes.md
 node_modules
 
 out
+
+*.vsix

@@ -29,7 +29,7 @@
     "commands": [
       {
         "command": "conventionsMom.init",
-        "title": "Conventions Mom: Initialize .namingrc.json"
+        "title": "Conventions Mom: Initialize .momknowsbest.json"
       }
     ]
   },

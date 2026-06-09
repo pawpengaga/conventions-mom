@@ -33,7 +33,7 @@ export function activate(context: vscode.ExtensionContext) {
   )
 
   // Observar el archivo de configuración por cambios en tiempo real y aplicar las restricciones a todos los archivos abiertos
-  const watcher = vscode.workspace.createFileSystemWatcher('**/.namingrc.json')
+  const watcher = vscode.workspace.createFileSystemWatcher('**/.momknowsbest.json')
   watcher.onDidChange(uri => {
     const workspaceRoot = getWorkspaceRoot(uri)
     if (workspaceRoot) configCache.delete(workspaceRoot)
@@ -61,7 +61,7 @@ function getConfig(uri: vscode.Uri): NamingConfig | null {
   if (!workspaceFolder) return null
 
   const root = workspaceFolder.uri.fsPath
-  const configPath = path.join(root, '.namingrc.json')
+  const configPath = path.join(root, '.momknowsbest.json')
 
   try {
     const stat = fs.statSync(configPath)
@@ -101,15 +101,15 @@ async function initConfig() {
 
   const profiles = ['spring-boot', 'nextjs', 'laravel', 'ruby-on-rails', 'generic-oop']
   const chosen = await vscode.window.showQuickPick(profiles, {
-    placeHolder: "Elige un perfil base para .namingrc.json"
+    placeHolder: "Elige un perfil base para .momknowsbest.json"
   })
   if (!chosen) return
 
 
-  const dest = path.join(folders[0].uri.fsPath, '.namingrc.json')
+  const dest = path.join(folders[0].uri.fsPath, '.momknowsbest.json')
   if (fs.existsSync(dest)) {
     const overwrite = await vscode.window.showWarningMessage(
-      '.namingrc.json ya existe. ¿Sobreescribir?',
+      '.momknowsbest.json ya existe. ¿Sobreescribir?',
       'Sí, sobreescribir', 'No',
     )
     if (overwrite !== 'Sí, sobreescribir') return
