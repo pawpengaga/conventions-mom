@@ -1,0 +1,45 @@
+{
+  "name": "conventions-mom",
+  "displayName": "Conventions Mom",
+  "description": "Rails-like naming conventions for Ruby on Rails, Spring Boot, Next.js, Laravel and any OOP project",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "author": "pawpengaga",
+  "license": "MIT",
+  "keywords": [
+    "linter",
+    "ruby-on-rails",
+    "laravel",
+    "spring-boot",
+    "conventions",
+    "oop"
+  ],
+  "categories": [
+    "Linters"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "conventionsMom.init",
+        "title": "Conventions Mom: Initialize .namingrc.json"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.42",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^6.0.3",
+    "@vscode/vsce": "^3.9.2"
+  }
+}
